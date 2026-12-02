@@ -26,6 +26,17 @@ export function PeoplePanel() {
     setDesk("");
   }
 
+  const statusCounts = useMemo(() => {
+    const counts: Record<string, number> = {};
+    STATUSES.forEach((s) => {
+      counts[s] = 0;
+    });
+    people.forEach((p) => {
+      if (counts[p.status] !== undefined) counts[p.status]++;
+    });
+    return counts;
+  }, [people]);
+
   const filteredPeople = useMemo(() => {
     return people.filter((p) => {
       const matchesTech = filterTechId ? p.techId === filterTechId : true;
@@ -41,6 +52,19 @@ export function PeoplePanel() {
 
   return (
     <Panel title="Employees / Dispatch List">
+      {/* Status Dashboard */}
+      <div className={styles.statsRow}>
+        {STATUSES.map((status) => (
+          <div key={status} className={styles.statBadge}>
+            <span className="muted" style={{ fontSize: "0.85rem" }}>
+              {status}
+            </span>
+            <strong style={{ fontSize: "1.2rem" }}>
+              {statusCounts[status]}
+            </strong>
+          </div>
+        ))}
+      </div>
       <form
         className="row"
         onSubmit={handleAdd}
