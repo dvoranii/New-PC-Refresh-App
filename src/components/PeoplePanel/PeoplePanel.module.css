@@ -1,0 +1,163 @@
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+  margin-top: 1rem;
+}
+
+.card {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 1rem;
+  background-color: #fff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.name {
+  font-size: 1.1rem;
+}
+
+.removeBtn {
+  background: none;
+  border: none;
+  color: #d32f2f;
+  font-size: 1.5rem;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.controls {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #555;
+}
+
+/* Updated to include textarea */
+.field select,
+.field input,
+.field textarea {
+  margin-top: 0.25rem;
+  padding: 0.4rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-family: inherit;
+  /* Use 16px to prevent iOS from auto-zooming on focus */
+  font-size: 16px;
+  width: 100%;
+  box-sizing: border-box; /* Ensures padding doesn't break the layout */
+}
+
+/* Specific textarea rules */
+.field textarea {
+  min-height: 80px;
+  max-height: 150px; /* Prevents it from growing too large */
+  resize: vertical; /* Techs can make it taller, but not wider */
+  line-height: 1.4;
+}
+.filterRow {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #eee;
+}
+
+.filterRow input {
+  flex: 1;
+}
+
+.filterRow select {
+  min-width: 180px;
+}
+
+.assignedTech {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 0.25rem;
+  padding: 0.4rem;
+  background-color: #f5f5f5;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  min-height: 38px;
+}
+
+.changeTechBtn {
+  background: none;
+  border: none;
+  color: #1976d2;
+  font-size: 0.8rem;
+  cursor: pointer;
+  text-decoration: underline;
+  padding: 0;
+}
+
+.changeTechBtn:hover {
+  color: #115293;
+}
+
+.assigningTech {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.25rem;
+}
+
+.assigningTech select {
+  flex: 1;
+}
+
+.cancelTechBtn {
+  background-color: #f5f5f5;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  cursor: pointer;
+  padding: 0 0.5rem;
+}
+
+.cancelTechBtn:hover {
+  background-color: #e0e0e0;
+}
+
+.field select:disabled {
+  background-color: #e0e0e0;
+  color: #888;
+  cursor: not-allowed;
+}
+
+.cardDone {
+  background-color: #e8f5e9 !important;
+  border-color: #81c784 !important;
+}
+.cardInProgress {
+  background-color: #fff9c4 !important;
+  border-color: #fff59d !important;
+}
+.cardNeedsIT {
+  background-color: #ffebee !important;
+  border-color: #e57373 !important;
+}
+.cardAbsent {
+  background-color: #f5f5f5 !important;
+  border-color: #bdbdbd !important;
+  opacity: 0.7;
+}
+.card {
+  border-left-width: 6px !important;
+}

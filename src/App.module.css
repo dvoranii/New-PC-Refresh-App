@@ -1,0 +1,20 @@
+.app {
+  padding: 16px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.title {
+  font-size: 20px;
+  margin: 0 0 16px;
+}
+.debug {
+  margin-top: 24px;
+}
+.debug pre {
+  font-size: 12px;
+  background: #fff;
+  border: 1px solid #e3e6ec;
+  border-radius: 8px;
+  padding: 10px;
+  overflow: auto;
+}
